@@ -1,0 +1,210 @@
+สร้างหน้า Front end เว็บไซต์แนะนำตัวเอง ประกอบด้วย
+ส่วนหัว (Header) เมนูนำทาง (Navigation) ส่วนเนื้อหา (Body) และส่วนท้าย (Footer)
+  
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>เว็บไซต์แนะนำตัวเอง</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+  <link rel="preconnect" href="https://fonts.gstatic.com&quot; crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700&display=swap&quot; rel="stylesheet">
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      font-family: 'Kanit', sans-serif;
+      background: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ===== Header ===== */
+    header{
+      background: linear-gradient(135deg, #d90429, #ef233c);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1{
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p{
+      font-size: 18px;
+    }
+
+    /* ===== Navigation ===== */
+    nav{
+      background: #2b2d42;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul{
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    nav a{
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover{
+      color: #ffd60a;
+    }
+
+    /* ===== Body ===== */
+    .container{
+      width: 90%;
+      max-width: 1100px;
+      margin: 40px auto;
+    }
+
+    section{
+      background: white;
+      margin-bottom: 25px;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    section h2{
+      color: #d90429;
+      margin-bottom: 15px;
+    }
+
+    .profile{
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .profile img{
+      width: 220px;
+      border-radius: 15px;
+      border: 5px solid #ef233c;
+    }
+
+    .skills ul{
+      margin-left: 20px;
+    }
+
+    /* ===== Footer ===== */
+    footer{
+      background: #2b2d42;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* ===== Responsive ===== */
+    @media(max-width:768px){
+      .profile{
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav ul{
+        flex-direction: column;
+        align-items: center;
+      }
+
+      header h1{
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>เว็บไซต์แนะนำตัวเอง</h1>
+    <p>ยินดีต้อนรับสู่เว็บไซต์ส่วนตัว</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#about">เกี่ยวกับฉัน</a></li>
+      <li><a href="#skills">ทักษะ</a></li>
+      <li><a href="#contact">ติดต่อ</a></li>
+    </ul>
+  </nav>
+
+  <!-- Body -->
+  <div class="container">
+
+    <!-- About -->
+    <section id="about">
+      <h2>เกี่ยวกับฉัน</h2>
+
+      <div class="profile">
+        <img src="img/peemai.PNG" alt="profile">
+
+        <div>
+          <h3>นางสาววรณัน พิมเสน</h3>
+          <p>
+            แผนกวิชาเทคโนโลยีสารสนเทศ  
+            สนใจด้าน Front-End Development,
+            ระบบเครือข่าย และการพัฒนาเว็บไซต์
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+      <h2>ทักษะความสามารถ</h2>
+
+      <ul>
+        <li>HTML / CSS / JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>Computer Network</li>
+        <li>MikroTik & Ubiquiti</li>
+        <li>Windows Server & Linux</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>ช่องทางติดต่อ</h2>
+
+      <p>Email :worananphimsen4e@email.com</p>
+      <p>Facebook :woranan phimsen
+      </p>
+      <p>โทรศัพท์ : 0983767753</p>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      © 2026 เว็บไซต์แนะนำตัวเอง | พัฒนาโดย นางสาววรณัน พิมเสน
+    </p>
+  </footer>
+
+</body>
+</html>
